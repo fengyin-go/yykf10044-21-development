@@ -6,6 +6,14 @@
         <p class="page-desc">{{ meta.desc }}</p>
       </div>
       <div class="page-actions">
+        <RouterLink
+          v-if="meta.key === 'climate'"
+          class="btn"
+          data-testid="climate-night-shift-entry"
+          to="/night-shift"
+        >
+          跨日夜班查询（23:00–次日02:00）
+        </RouterLink>
         <button class="btn primary" data-testid="open-create" type="button" @click="openCreate">
           登记{{ meta.entity }}
         </button>
